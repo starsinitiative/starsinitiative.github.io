@@ -360,15 +360,16 @@ a.card:hover .card-link .btn-arrow { transform: translateX(4px); }
 .member:hover { color: var(--ink-1); }
 .member-avatar {
   flex: none;
-  width: 58px; height: 58px;
+  width: 88px; height: 88px;
   display: grid; place-items: center;
   border-radius: 4px;
   font-family: var(--font-display);
-  font-size: 1.1rem; font-weight: 600; letter-spacing: .06em;
+  font-size: 1.4rem; font-weight: 600; letter-spacing: .06em;
   color: var(--brass-hi);
   background: rgba(242,184,75,.06);
   border: 1px solid rgba(242,184,75,.4);
 }
+.member-photo { object-fit: cover; }
 .member h3 { font-size: 1.15rem; margin: 0 0 2px; }
 .member p { margin: 0; font-size: 15px; color: var(--ink-3); line-height: 1.45; }
 .member--join .member-avatar {
